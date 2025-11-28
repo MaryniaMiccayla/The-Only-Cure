@@ -1,0 +1,11 @@
+ItemName_PTBR = {
+
+    ItemName_TOC.Surg_Arm_Tourniquet_L = "Torniquete",
+    ItemName_TOC.Surg_Arm_Tourniquet_R = "Torniquete",
+
+    ItemName_TOC.Prost_NormalArm_L = "Braço Protético",
+    ItemName_TOC.Prost_NormalArm_R = "Braço Protético",
+
+    ItemName_TOC.Prost_HookArm_L = "Braço Protético - Gancho",
+    ItemName_TOC.Prost_HookArm_R = "Braço Protético - Gancho",
+}

@@ -1,0 +1,10 @@
+Sandbox_PTBR = {
+    Sandbox_TOC = "The Only Cure",
+    Sandbox_TOC_CicatrizationSpeed = "Velocidade de Cicatrização",
+    Sandbox_TOC_WoundDirtynessMultiplier = "Multiplicador de Sujeira do Ferimento",
+    Sandbox_TOC_SurgeonAbilityImportance = "Relevância da habilidade de cirurgião",
+    Sandbox_TOC_EnableZombieAmputations = "Habilitar amputações por Zumbis",
+    Sandbox_TOC_ZombieAmputationDamageThreshold = "Limite de dano para amputações por Zumbi",
+    Sandbox_TOC_ZombieAmputationDamageChance = "Chance de dano de amputações por Zumbi",
+
+}

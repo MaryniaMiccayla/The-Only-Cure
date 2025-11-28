@@ -1,0 +1,24 @@
+IGUI_PTBR = {
+    IGUI_Yes = "Sim",
+    IGUI_No = "Não",
+
+    IGUI_perks_Amputations = "Amputações",
+    IGUI_perks_Side_R = "Lado Direito",
+    IGUI_perks_Right Side_Description = "Familiaridade com amputações no lado direito do corpo",
+    IGUI_perks_Side_L = "Lado Esquerdo",
+    IGUI_perks_Left Side_Description = "Familiaridade com amputações no lado esquerdo do corpo",
+    IGUI_perks_Prosthesis = "Familiaridade com Próteses",
+    IGUI_perks_Prosthesis Familiarity_Description = "Familiaridade com membros protéticos",
+
+    IGUI_ItemCat_Prosthesis = "Prótese",
+    IGUI_ItemCat_Surgery = "Cirurgia",
+    IGUI_ItemCat_Amputation = "Amputação",
+
+    IGUI_HealthPanel_Cicatrization = "Cicatrização",
+    IGUI_HealthPanel_Cicatrized = "Cicatrização Concluída",
+    IGUI_HealthPanel_Cauterized = "Cauterizado",
+    IGUI_HealthPanel_WoundDirtyness = "Sujeira do Ferimento",
+    IGUI_HealthPanel_ProstEquipped = "Prótese Equipada",
+
+    IGUI_Confirmation_Amputate = " <CENTRE> Você realmente deseja amputar esse membro?",
+}

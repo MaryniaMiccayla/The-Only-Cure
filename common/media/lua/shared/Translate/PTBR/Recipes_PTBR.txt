@@ -1,0 +1,4 @@
+Recipes_PTBR = {
+    Recipe_Craft_Prosthetic_Arm = "Criar Braço Protético",
+    Recipe_Craft_Prosthetic_Hook = "Criar Gancho Protético",
+}
